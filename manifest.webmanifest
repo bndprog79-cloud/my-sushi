@@ -1,13 +1,13 @@
 {
   "name": "MySushi",
   "short_name": "MySushi",
-  "description": "MySushi — Суши · пицца · курица",
+  "description": "MySushi — Sushi · Pizza · Chicken",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#F8F8F6",
-  "background_color": "#F8F8F6",
+  "theme_color": "#13110F",
+  "background_color": "#13110F",
   "icons": [
     {
       "src": "icons/icon-192.png",

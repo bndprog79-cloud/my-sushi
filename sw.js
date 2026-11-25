@@ -11,7 +11,7 @@
  */
 'use strict';
 
-const CACHE_VERSION = '5ad5dea05a';
+const CACHE_VERSION = 'e73fc1314c';
 const CACHE_PREFIX = 'my-sushi-';
 const CACHE = CACHE_PREFIX + CACHE_VERSION;
 const PAGE = './';
@@ -128,18 +128,14 @@ const PHOTO_PRECACHE = [
   './photos/kat-mini.webp',
   './photos/kat-pizza-t.webp',
   './photos/kat-pizza.webp',
-  './photos/kat-sety-10-20-t.webp',
-  './photos/kat-sety-10-20.webp',
-  './photos/kat-sety-100-t.webp',
-  './photos/kat-sety-100.webp',
-  './photos/kat-sety-30-t.webp',
-  './photos/kat-sety-30.webp',
-  './photos/kat-sety-40-50-t.webp',
-  './photos/kat-sety-40-50.webp',
-  './photos/kat-sety-60-90-t.webp',
-  './photos/kat-sety-60-90.webp',
-  './photos/kat-sety-bez-sushi-t.webp',
-  './photos/kat-sety-bez-sushi.webp',
+  './photos/kat-sety-2-3-t.webp',
+  './photos/kat-sety-2-3.webp',
+  './photos/kat-sety-4-5-t.webp',
+  './photos/kat-sety-4-5.webp',
+  './photos/kat-sety-6-8-t.webp',
+  './photos/kat-sety-6-8.webp',
+  './photos/kat-sety-9-12-t.webp',
+  './photos/kat-sety-9-12.webp',
   './photos/kat-sousy-t.webp',
   './photos/kat-sousy.webp',
   './photos/kat-sushi-t.webp',
