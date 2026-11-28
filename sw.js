@@ -11,7 +11,7 @@
  */
 'use strict';
 
-const CACHE_VERSION = 'e73fc1314c';
+const CACHE_VERSION = '68aa8e860b';
 const CACHE_PREFIX = 'my-sushi-';
 const CACHE = CACHE_PREFIX + CACHE_VERSION;
 const PAGE = './';
